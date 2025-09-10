@@ -1,6 +1,6 @@
 public class TheBankBalance {
     public static void main(String[] args){
-        int balance=-120;
+        int balance=90;
         if(balance>0){
             System.out.println("Positive Balance");
         }
