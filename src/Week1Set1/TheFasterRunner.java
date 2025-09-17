@@ -1,3 +1,5 @@
+package Week1Set1;
+
 public class TheFasterRunner {
     public static void main(String[] args){
         int arjuntime1=10;   //in seconds

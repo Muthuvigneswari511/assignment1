@@ -1,3 +1,5 @@
+package Week1Set1;
+
 public class TheBankBalance {
     public static void main(String[] args){
         int balance=90;

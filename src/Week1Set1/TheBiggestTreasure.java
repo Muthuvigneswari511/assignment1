@@ -1,3 +1,5 @@
+package Week1Set1;
+
 public class TheBiggestTreasure {
     public static void main(String[] args){
         //input1

@@ -1,3 +1,5 @@
+package Week1Set1;
+
 public class TheLightBulbTest {
     public static void main(String[] args){
         int n=0;
